@@ -1,0 +1,228 @@
+/* ===== RESET & BASE ===== */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: 'Roboto', sans-serif;
+  background-color: #F8F9FC;
+  color: #343A40;
+  line-height: 1.6;
+}
+
+/* ===== NAVIGATION ===== */
+.site-header {
+  background-color: #b8b7b7;
+  box-shadow: 0 2px 4px rgba(0, 0, 0, 0.05);
+  position: sticky;
+  top: 0;
+  z-index: 999;
+}
+
+.nav-primary {
+  max-width: 1200px;
+  margin: auto;
+  padding: 15px 20px;
+
+}
+
+.nav-list {
+  display: flex;
+  justify-content: center;
+  list-style: none;
+  gap: 30px;
+  
+}
+
+.nav-link {
+  text-decoration: none;
+  color: #4E73DF;
+  font-weight: 500;
+  font-size: 1rem;
+  position: relative;
+  padding: 8px 0;
+}
+
+.nav-link::after {
+  content: "";
+  display: block;
+  width: 0%;
+  height: 2px;
+  background-color: #0c0e0d;
+  transition: 0.3s ease;
+  margin-top: 5px;
+}
+
+.nav-link:hover::after {
+  width: 100%;
+}
+
+/* ===== SECTION BASE ===== */
+.section {
+  padding: 80px 20px;
+  max-width: 1000px;
+  margin: auto;
+  background-color: #ffffff;
+  margin-bottom: 40px;
+  border-radius: 12px;
+  box-shadow: 0 5px 10px rgba(0,0,0,0.05);
+}
+
+.section h2 {
+  font-size: 2rem;
+  color: #2f38ad;
+  margin-bottom: 20px;
+  text-align: center;
+}
+
+/* ===== HOME ===== */
+.section-home {
+  text-align: center;
+}
+
+.section-home h1 {
+  font-size: 2.8rem;
+  color: #1CC88A;
+  margin-bottom: 15px;
+}
+
+.section-home p {
+  font-size: 1.1rem;
+  margin-bottom: 30px;
+}
+
+.section-home video {
+  max-width: 100%;
+  border-radius: 12px;
+  box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+}
+
+/* ===== ABOUT ===== */
+.section-about ul {
+  list-style: square;
+  margin-left: 30px;
+  margin-top: 15px;
+}
+
+.section-about li {
+  margin-bottom: 8px;
+}
+
+.section-about audio {
+  margin-top: 20px;
+  width: 100%;
+}
+
+/* ===== WORK ===== */
+.section-work table {
+  width: 100%;
+  border-collapse: collapse;
+  margin-top: 20px;
+}
+
+.section-work th,
+.section-work td {
+  border: 1px solid #ddd;
+  padding: 12px 15px;
+  text-align: left;
+}
+
+.section-work th {
+  background-color: #4E73DF;
+  color: #fff;
+}
+
+.section-work tr:nth-child(even) {
+  background-color: #f4f7fa;
+}
+
+/* ===== RESUME ===== */
+.section-resume ul {
+  list-style-type: disc;
+  margin-left: 25px;
+}
+
+.section-resume li {
+  margin-bottom: 10px;
+}
+
+/* ===== CONTACT ===== */
+.section-contact form {
+  max-width: 600px;
+  margin: auto;
+}
+
+.section-contact input,
+.section-contact textarea {
+  width: 100%;
+  padding: 12px;
+  margin-bottom: 20px;
+  border: 1px solid #ccc;
+  border-radius: 6px;
+  font-size: 1rem;
+  font-family: inherit;
+  transition: border-color 0.3s;
+}
+
+.section-contact input:focus,
+.section-contact textarea:focus {
+  border-color: #4E73DF;
+  outline: none;
+}
+
+.section-contact button {
+  background-color: #2f38ad;
+  color: white;
+  border: none;
+  padding: 12px 25px;
+  font-size: 1rem;
+  border-radius: 6px;
+  cursor: pointer;
+
+  transition: background-color 0.3s;
+}
+
+.section-contact button:hover {
+  background-color: #5d6d67;
+}
+
+/* ===== FOOTER ===== */
+footer {
+  background-color: #fff;
+  padding: 20px;
+  text-align: center;
+  color: #6c757d;
+  font-size: 0.95rem;
+  border-top: 1px solid #ddd;
+}
+
+footer a {
+  color: #4E73DF;
+  text-decoration: none;
+}
+
+footer a:hover {
+  text-decoration: underline;
+}
+
+/* ===== RESPONSIVE ===== */
+@media (max-width: 768px) {
+  .nav-list {
+    flex-direction: column;
+    gap: 15px;
+  }
+
+  .section {
+    padding: 50px 15px;
+  }
+
+  .section-home h1 {
+    font-size: 2rem;
+  }
+
+  .section h2 {
+    font-size: 1.6rem;
+  }
+}

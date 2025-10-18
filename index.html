@@ -1,0 +1,114 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>portefeuille</title>
+
+  <!-- Google Fonts - Roboto -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@300;400;500;700&display=swap" rel="stylesheet">
+
+  <!-- Fichier CSS -->
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+  <!-- ===== NAVIGATION ===== -->
+  <header class="site-header">
+    <nav class="nav-primary" aria-label="Navigation principale">
+      <ul class="nav-list">
+        <li class="nav-item"><a class="nav-link" href="#home">Acceuil</a></li>
+        <li class="nav-item"><a class="nav-link" href="#about">A propos</a></li>
+        <li class="nav-item"><a class="nav-link" href="#work">projets
+        </a></li>
+        <li class="nav-item"><a class="nav-link" href="#resume">CV</a></li>
+        <li class="nav-item"><a class="nav-link" href="#contact">Contact</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <!-- ===== SECTION Home ===== -->
+  <section id="home" class="section section-home">
+    <h2>Bienvenue sur mon Portfolio</h2>
+    <p>Bonjour ! Je suis <strong>Sabrine Bouzidi</strong>, développeuse web passionnée. Découvrez ici mes projets, mon parcours et comment me contacter.</p>
+
+    <video width="500" controls>
+      <source src="document/video1.mp4" type="video/mp4">
+      Votre navigateur ne supporte pas la lecture vidéo.
+    </video>
+  </section>
+
+  <!-- ===== SECTION About ===== -->
+  <section id="about" class="section section-about">
+    <h2>À propos de moi</h2>
+    <p>Je suis une développeuse web spécialisée en création de sites modernes et interactifs.</p>
+    <h3>Mes compétences :</h3>
+    <ul>
+      <li>HTML, CSS, JavaScript</li>
+      <li>Création de sites vitrines</li>
+      <li>Montage vidéo et audio</li>
+    </ul>
+
+    
+  </section>
+
+  <!-- ===== SECTION Work ===== -->
+  <section id="work" class="section section-work">
+    <h2>Mes Projets</h2>
+    <table border="1">
+      <tr>
+        <th>Projet</th>
+        <th>Description</th>
+        <th>Technologies</th>
+      </tr>
+      <tr>
+        <td>Site Portfolio</td>
+        <td>Mon propre site de présentation</td>
+        <td>HTML, CSS</td>
+      </tr>
+      <tr>
+        <td>Application To-Do</td>
+        <td>Application pour gérer les tâches quotidiennes</td>
+        <td>JavaScript</td>
+      </tr>
+    </table>
+  </section>
+
+  <!-- ===== SECTION Resume ===== -->
+  <section id="resume" class="section section-resume">
+    <h2>Mon CV</h2>
+    <ul>
+      <li>2023 : Licence en Informatique</li>
+      <li>2024 : Stage en développement web</li>
+      <li>2025 : Création de sites web</li>
+    </ul>
+  </section>
+
+  <!-- ===== SECTION Contact ===== -->
+  <section id="contact" class="section section-contact">
+    <h2>Contactez-moi</h2>
+    <form action="#" method="post">
+      <label for="name">Nom :</label><br>
+      <input type="text" id="name" name="name" placeholder="Votre nom" required><br><br>
+
+      <label for="email">Email :</label><br>
+      <input type="email" id="email" name="email" placeholder="Votre email" required><br><br>
+
+      <label for="message">Message :</label><br>
+      <textarea id="message" name="message" rows="5" cols="40" placeholder="Votre message" required></textarea><br><br>
+
+      <button type="submit">Envoyer</button>
+    </form>
+  </section>
+
+  <!-- ===== FOOTER ===== -->
+  <footer>
+    <p>&copy; Tous droits réservés.</p>
+    <p><a href="#home">Retour en haut</a></p>
+  </footer>
+
+</body>
+</html>
